@@ -1,0 +1,129 @@
+@import './color/color.less';
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+[data-theme='dark'] {
+  body {
+    background-color: #000;
+    color: rgba(0 0 0 / 85%);
+  }
+}
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+.ant-modal .ant-modal-title {
+  font-size: 15px;
+}
+.ant-modal .ant-modal-close {
+  top: 12px;
+  width: 30px;
+}
+.ant-modal .ant-modal-header {
+  padding: 10px 12px;
+}
+.ant-modal .ant-modal-body {
+  padding: 12px;
+}
+.modal-form .ant-modal-footer {
+  padding-right: 40px;
+}
+.modal-merge-form .ant-modal-footer {
+  padding-right: 82px;
+}
+.modal-close-x {
+  width: 50px;
+  margin-right: 5px;
+  display: flex;
+  align-items: center;
+}
+.ant-checkbox-wrapper {
+  height: 32px;
+  padding: 0 15px 0 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  width: auto;
+  // max-width: 180px;
+  margin-bottom: 5px;
+}
+[data-theme='light'] {
+  .ant-checkbox-wrapper {
+    border: 1px solid #dfe1e6;
+  }
+}
+[data-theme='dark'] {
+  .ant-checkbox-wrapper {
+    border: 1px solid #3e4141;
+  }
+}
+.ant-checkbox-wrapper-checked {
+  border: 1px solid #2179FC;
+}
+.ant-btn.special-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+  line-height: 1;
+}
+.design-comp {
+  padding: 1px;
+  cursor: pointer;
+  // &:hover {
+  //   border: 1px dashed #1890ff;
+  // }
+}
+.design-comp-active {
+  border: 1px dashed #1890ff !important;
+  margin: 5px 0;
+}
+.language-input {
+  border-color: #348ded;
+}
+.error-input {
+  border-color: red;
+}
+.error-data {
+  color: red;
+}
+.tip-head {
+  padding-left: 10px;
+  display: flex;
+}
+.ant-segmented-item-label {
+  min-height: 18px !important;
+  line-height: 18px!important;
+}
+// @media (prefers-color-scheme: light) {
+//   :root {
+//     color: #213547;
+//     background-color: #ffffff;
+//   }
+//   a:hover {
+//     color: #747bff;
+//   }
+//   button {
+//     background-color: #f9f9f9;
+//   }
+// }

@@ -1,0 +1,56 @@
+// 账套操作类型
+export type AccountActionType =
+  | ''
+  | 'history'
+  | 'save'
+  | 'moduleManage'
+  | 'upload'
+  | 'uploadOld'
+  | 'export_analysis'
+  | 'del_analysis'
+  | 'add'
+  | 'record'
+  | 'merge'
+  | 'info'
+  | 'check';
+// 激活的路由类型
+export type ActivatedRouteType =
+  | 'model'
+  | 'project'
+  | 'home'
+  | 'dictionaries'
+  | 'dictionaries-field'
+  | 'check'
+  | 'language'
+  | 'permission'
+  | 'history'
+  | 'search'
+  | 'space'
+  | 'catalog'
+  | 'module'
+  | 'groups'
+  | 'group'
+  | 'fill'
+  | 'link'
+  | 'query'
+  | 'design'
+  | 'moduleManage';
+
+// 激活的右侧卡片信息类别
+export type ActivatedModuleType =
+  | 'project'
+  | 'model'
+  | 'catalog'
+  | 'module'
+  | 'module-sort'
+  | 'groups'
+  | 'group'
+  | 'field'
+  | 'link'
+  | 'fill'
+  | 'query'
+  | 'permission'
+  | 'language'
+  | 'design'
+  | 'app-form'
+  | 'app-list';

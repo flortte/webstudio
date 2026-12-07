@@ -1,0 +1,25 @@
+<svg width="52.000000" height="51.999996" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<filter id="filter_3_3_dd" x="0.000000" y="0.000000" width="52.000000" height="51.999996" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+			<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+			<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+			<feOffset dx="2" dy="2"/>
+			<feGaussianBlur stdDeviation="2"/>
+			<feComposite in2="hardAlpha" operator="out" k2="-1" k3="1"/>
+			<feColorMatrix type="matrix" values="0 0 0 0 0.20392 0 0 0 0 0.55294 0 0 0 0 0.92941 0 0 0 0.6 0"/>
+			<feBlend mode="normal" in2="BackgroundImageFix" result="effect_dropShadow_1"/>
+			<feBlend mode="normal" in="SourceGraphic" in2="effect_dropShadow_1" result="shape"/>
+		</filter>
+		<pattern id="pattern_3_30" patternContentUnits="objectBoundingBox" width="1.000000" height="1.000000">
+			<use xlink:href="#image3_3_0" transform="matrix(0.025,0,0,0.025,0,0)"/>
+		</pattern>
+		<image id="image3_3_0" width="40.000000" height="40.000000" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAABHNCSVQICAgIfAhkiAAAA7dJREFUWIXtl1uIVWUUgL81DpqWWSMyFZYNZWamZWXCTBftxTKixi429NBNgh4CKXyLJCySkl6aCCKpSIgKUxJkgnJKikCFNCstKLuZ5S1pJhM1vx7+3+kwnZk5c2ZbL2fBZnP2Xpfv/Ptf618LalKTmvQrUYQTdQRwHjATmAycDPwBbAU2ATsi4tD/AqiOBxYANwHjM9ww4C+gC9gFvAUsj4jd/ymgugB4HBgFrAO+B74CuoFTgEnA2cAVQB3wcESsHErMwcA9bZJVaqta14denXqX+rq6V11cNMiUHGChuki9rQTuWXVshX4mqO1ql/pIEWBT1TfUL7LT4/Jnvr9Qhc8G9VV1uzp9KHAPqD+qe9Tn1csz8EVqszpPPa1K303qZrWzWriFeYXeVi9Qh1flqP8YT6k7c6wzBmM4S92fN/S4osFK4kzK+3Gjulu9vxKjUN9VO9WLTxRcSbyT1HvU1/KiPDmQQUv+tMtONFyvuGepz+WVbOtLqUFdov6gzigYoCUnVZt6a/4dvXQa1dU5/qml7+rzfSwwEfgW2FIQ2DXAJcBlwBRgBHAY+BKYrb4fEZ8ARMSv6krSOT5PfTMiDpYC1gEjSceTBcDdDswlHYEvATtK/E4DWoEL1TER0ZGfrwbuA64COknHZg/gEeB3oCE/OzIImLHAzcCVwBjgF2A08DXwYkTs62XyjbqR1GA8qHZFxMcR0aWOBsaRVhtIKwfwG+mQH01qmSoBq1fnAu2kpuAAsA84RNoq7WXgAIiIn0gr+zlwS8lxeThf//6K6qXqUfWZCgHnqGvUxeq0SmzK+GhW16pP5KK9SX1MbejLYJW6a6BMVs8xNQrL1GHVwGU/jer8DLld3aZO7s9gcq5Ha9Sp/ejNV9er51cL18tfk/qo+qF6hzqqP+Xr8z95R73bMn2eqf1aoZ5eBGD22aCuUzeos44/r++tGBEdajewHFgC3Kh+R9r4B0kZfh0pKSrO9oEkIvarnwH3AlcDH5QFzMofqS2kUnAnqTaNyvrdpFljK2nuKFL2AsOBnlauLGCG3AssBZbmvdaUIY8Bc4BmYCqwoUDA6aSSt21IXtRz1S1qhzqxCDJ1Zva5Qp1w/HnVU53aCrwCrAdeBj4F9uTXlZSeY6SC3ECa+h7Kdm0RsXPIgBnyBtLYOQP4mZRE8s8J1a95vkaS5un3gEURsblUqYjB/UxgNnAt0JjhKmk4IusdIM3UayNiTzmlQkStJyVdJavXYwYcjYjCylVNalKTmgxS/gZaKtccQU7f2wAAAABJRU5ErkJggg=="/>
+	</defs>
+	<rect width="52.000000" height="51.999996" fill="#F5F8FD"/>
+	<g filter="url(#filter_3_3_dd)">
+		<rect id="cloud" x="4.000000" y="4.000000" width="40.000000" height="39.999996" fill="url(#pattern_3_30)" fill-opacity="1.000000"/>
+	</g>
+</svg>

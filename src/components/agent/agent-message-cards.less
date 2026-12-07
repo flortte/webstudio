@@ -1,0 +1,76 @@
+.agent-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  strong {
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+.agent-card-badges {
+  display: flex;
+  gap: 4px;
+  :deep(.ant-tag) {
+    margin: 0;
+  }
+}
+
+.agent-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  padding-top: 2px;
+  min-width: 0;
+  :deep(.ant-btn) {
+    flex: 0 0 auto;
+    padding-inline: 10px;
+    white-space: nowrap;
+  }
+}
+
+.agent-impact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 4px;
+  min-width: 0;
+  max-height: 220px;
+  overflow-y: auto;
+}
+.agent-impact-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--agent-bg);
+  border: 1px solid var(--agent-border);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.agent-impact-mod {
+  font-weight: 500;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 48%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.agent-impact-use {
+  color: var(--agent-muted);
+  flex: 1 1 0;
+  min-width: 0;
+  text-align: right;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}

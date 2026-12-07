@@ -1,0 +1,65 @@
+.agent-square-card {
+  position: relative;
+  flex: none;
+  width: 68px;
+  height: 68px;
+  border-radius: 10px;
+  border: 1px solid var(--agent-border);
+  background: var(--agent-bg);
+  :deep(.ant-image) {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 9px;
+    overflow: hidden;
+  }
+  :deep(.ant-image-img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    cursor: pointer;
+  }
+}
+.agent-square-doc {
+  width: 100%;
+  height: 100%;
+  border-radius: 9px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: default;
+}
+.agent-square-doc-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+.agent-square-doc-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+.agent-square-doc-size {
+  font-size: 10px;
+  line-height: 1.1;
+  color: var(--agent-muted);
+}
+.agent-square-doc-foot {
+  flex: none;
+  padding: 4px 6px;
+  border-top: 1px solid var(--agent-border);
+  background: rgba(128, 128, 128, 0.06);
+}
+.agent-square-foot-name {
+  display: block;
+  font-size: 10px;
+  line-height: 1.2;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

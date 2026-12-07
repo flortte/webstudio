@@ -1,0 +1,100 @@
+// 主题色
+@primary_color-1: #134197;
+@primary_color-2: #4068ce;
+@primary_color-3: #49a7fe;
+@primary_color-4: #4dd2ff;
+
+// 前景色
+@fore_color-1: #444;
+@fore_color-2: #c5bfbf;
+@fore_color-3: @primary_color-3;
+
+// 背景色
+@bg_color-1: #10121c;
+@bg_color-2: #21232e;
+@bg_color-3: #2d2f3d;
+@bg_color_panel: #0c2035;
+
+// 特殊颜色设定
+@special_color-1: #d87a16;
+@special_color-2: #e89a3c;
+@special_color-3: #f3b765;
+@special_color-4: #f8cf8d;
+
+// 字体大小
+@text_font-1: 1.4rem;
+@text_font-2: 1.2rem;
+@text_font-3: 1rem;
+@field_text_color: #e8e5df; // #515a6e;
+
+// 标题主色
+@main_title: @fore_color-1;
+// :select颜色
+@color_select: @primary_color-4;
+// :disabled颜色
+@color_disabled: @fore_color-2;
+
+// 默认边框颜色
+@border_color-1: rgba(217, 217, 2117, 0.2);
+
+// border配置
+// 默认边框
+@border_default:1px solid @border_color-1;
+
+/********** 自定义button相关配置 ***********/
+// button背景色
+@btn_bg_color: @fore_color-1;
+@btn_hover_color: lighten(@btn_bg_color, 20%);
+// button边框颜色
+@btn_border_color: @fore_color-2;
+// button圆角度
+@btn_border_radius: 8px;
+// button文字颜色
+@btn_font_color: @primary_color-1;
+// button文字大小
+@btn_font: 1rem;
+// button文字粗细
+@btn_font_weight: 600;
+// button logo大小
+@btn_logo_font: 2rem;
+
+// // button背景色
+// @btn_bg_color: #0f23a1;
+// @btn_border: #10239e;
+
+// 动态table header背景色
+// @table_header_bg_color: darken(@btn_bg_color, 25%);
+
+// 标题主色
+@main_title: @fore_color-1;
+
+/********* card区域 *********/
+// card基础色
+@card_base_color: @fore_color-3;
+@card_logo_bg_color: darken(@card_base_color, 5%);
+// card前景色
+@card_foreground_color: lighten(@card_base_color, 15%);
+
+// card title 前景色
+@card_title_color: @fore_color-1;
+
+//****** 动态card区域*********/
+@dynamic_card_bg: #2a2c3a;
+@dynamic_card_color: #ffffff;
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background-color: #cacacc;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #9ba0ba;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #424558;
+}
+::-webkit-scrollbar-thumb:active {
+  background-color: #424558;
+}
